@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-12T04:03:27.001064+00:00",
+  "generated_at": "2026-12-13T02:40:23.330629+00:00",
   "prices": {
-    "BTC": 47432,
-    "ETH": 1456.89,
+    "BTC": 47888,
+    "ETH": 1468.21,
+    "SHOP": 161.28,
     "XE": 7.77,
-    "CRSP": 42.98,
-    "BEAM": 27.94,
     "KTOS": 32.41,
-    "ARCT": 8.94,
     "SDGR": 22.65,
-    "GRMN": 275.48,
+    "ARCT": 8.94,
+    "LHX": 265.89,
     "PLTR": 179.83,
     "NVDA": 127.53,
     "AMD": 420.28,
@@ -40,19 +39,19 @@
     "SPY": 705.29,
     "USDT": 1.0,
     "USDC": 1.0,
-    "BNB": 447.75,
+    "BNB": 452.93,
     "XRP": 0.78,
-    "SOL": 57.7,
-    "FIGR_HELOC": 1.05,
+    "SOL": 57.59,
+    "FIGR_HELOC": 1.06,
     "TRX": 0.27,
-    "HYPE": 59.26,
-    "ZEC": 728.75,
-    "LEO": 9.29,
+    "HYPE": 59.97,
+    "ZEC": 723.5,
+    "LEO": 9.58,
     "DOGE": 0.05,
     "USDS": 1.0,
-    "XMR": 337.6
+    "XMR": 348.49
   },
-  "latest_trade_date": "2026-12-10",
+  "latest_trade_date": "2026-12-11",
   "source": "ARK Invest (arkfunds.io) + crypto whales (CoinGecko) + Congress (CongressInvests/EFD)",
   "traders": [
     {
@@ -107,7 +106,7 @@
       "id": 7,
       "name": "Michael Saylor",
       "fund": "Strategy (BTC Treasury)",
-      "port": 40459496000,
+      "port": 40848464000,
       "style": "BTC Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -115,7 +114,7 @@
       "id": 8,
       "name": "Strive",
       "fund": "Strive (BTC Treasury)",
-      "port": 2096968720,
+      "port": 2117128480,
       "style": "BTC Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -123,7 +122,7 @@
       "id": 9,
       "name": "Twenty One Capital",
       "fund": "Twenty One Capital (BTC Treasury)",
-      "port": 2088674760,
+      "port": 2108754784,
       "style": "BTC Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -131,7 +130,7 @@
       "id": 10,
       "name": "Metaplanet",
       "fund": "Metaplanet (BTC Treasury)",
-      "port": 2087008000,
+      "port": 2107072000,
       "style": "BTC Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -139,7 +138,7 @@
       "id": 11,
       "name": "Bitcoin Standard Treasury Company",
       "fund": "Bitcoin Standard Treasury Company (BTC Treasury)",
-      "port": 1423956072,
+      "port": 1437645648,
       "style": "BTC Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -147,7 +146,7 @@
       "id": 12,
       "name": "BitMine Immersion",
       "fund": "BitMine Immersion (ETH Treasury)",
-      "port": 8889690738,
+      "port": 8958763420,
       "style": "ETH Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -155,7 +154,7 @@
       "id": 13,
       "name": "Changpeng Zhao (CZ)",
       "fund": "Binance / BNB",
-      "port": 42088500000,
+      "port": 42575420000,
       "style": "BNB Treasury / Accumulation",
       "src": "CoinGecko + SEC filings"
     },
@@ -234,154 +233,154 @@
   ],
   "trades": [
     {
-      "id": 17,
+      "id": 16,
       "tid": 7,
       "ticker": "BTC",
       "co": "Bitcoin",
       "action": "BUY",
       "shares": 853000.0,
-      "price": 47432,
-      "value": 40459496000,
-      "date": "2026-12-12",
-      "port": 40459496000,
+      "price": 47888,
+      "value": 40848464000,
+      "date": "2026-12-13",
+      "port": 40848464000,
       "why": "Holds 853,000 BTC (#1 corporate BTC holder on Earth). All purchases disclosed via SEC filings.",
       "asset": "crypto"
     },
     {
-      "id": 18,
+      "id": 17,
       "tid": 8,
       "ticker": "BTC",
       "co": "Bitcoin",
       "action": "BUY",
       "shares": 44210.0,
-      "price": 47432,
-      "value": 2096968720,
-      "date": "2026-12-12",
-      "port": 2096968720,
+      "price": 47888,
+      "value": 2117128480,
+      "date": "2026-12-13",
+      "port": 2117128480,
       "why": "Holds 44,210 BTC (#2 corporate BTC holder). All purchases disclosed via SEC filings.",
       "asset": "crypto"
     },
     {
-      "id": 19,
+      "id": 18,
       "tid": 9,
       "ticker": "BTC",
       "co": "Bitcoin",
       "action": "BUY",
       "shares": 44035.14,
-      "price": 47432,
-      "value": 2088674760,
-      "date": "2026-12-12",
-      "port": 2088674760,
+      "price": 47888,
+      "value": 2108754784,
+      "date": "2026-12-13",
+      "port": 2108754784,
       "why": "Holds 44,035 BTC (#3 corporate BTC holder). All purchases disclosed via SEC filings.",
       "asset": "crypto"
     },
     {
-      "id": 20,
+      "id": 19,
       "tid": 10,
       "ticker": "BTC",
       "co": "Bitcoin",
       "action": "BUY",
       "shares": 44000.0,
-      "price": 47432,
-      "value": 2087008000,
-      "date": "2026-12-12",
-      "port": 2087008000,
+      "price": 47888,
+      "value": 2107072000,
+      "date": "2026-12-13",
+      "port": 2107072000,
       "why": "Holds 44,000 BTC (#4 corporate BTC holder). All purchases disclosed via SEC filings.",
       "asset": "crypto"
     },
     {
-      "id": 21,
+      "id": 20,
       "tid": 11,
       "ticker": "BTC",
       "co": "Bitcoin",
       "action": "BUY",
       "shares": 30021.0,
-      "price": 47432,
-      "value": 1423956072,
-      "date": "2026-12-12",
-      "port": 1423956072,
+      "price": 47888,
+      "value": 1437645648,
+      "date": "2026-12-13",
+      "port": 1437645648,
       "why": "Holds 30,021 BTC (#5 corporate BTC holder). All purchases disclosed via SEC filings.",
       "asset": "crypto"
     },
     {
-      "id": 22,
+      "id": 21,
       "tid": 12,
       "ticker": "ETH",
       "co": "Ethereum",
       "action": "BUY",
       "shares": 6101827.0,
-      "price": 1456.89,
-      "value": 8889690738,
-      "date": "2026-12-12",
-      "port": 8889690738,
+      "price": 1468.21,
+      "value": 8958763420,
+      "date": "2026-12-13",
+      "port": 8958763420,
       "why": "Holds 6,101,827 ETH (largest corporate ETH holder).",
       "asset": "crypto"
     },
     {
-      "id": 23,
+      "id": 22,
       "tid": 13,
       "ticker": "BNB",
       "co": "BNB",
       "action": "BUY",
       "shares": 94000000,
-      "price": 447.75,
-      "value": 42088500000,
-      "date": "2026-12-12",
-      "port": 42088500000,
+      "price": 452.93,
+      "value": 42575420000,
+      "date": "2026-12-13",
+      "port": 42575420000,
       "why": "Richest crypto figure of 2026 and the cycle's biggest fortune gainer. Majority owner of Binance; est. personal BNB stake shown at live price.",
       "asset": "crypto"
     },
     {
       "id": 1,
       "tid": 1,
-      "ticker": "XE",
-      "co": "X-Energy Inc",
-      "action": "BUY",
-      "shares": 351691,
-      "price": 7.55,
-      "value": 2655267,
-      "date": "2026-12-10",
+      "ticker": "SHOP",
+      "co": "Shopify Inc.",
+      "action": "SELL",
+      "shares": 18098,
+      "price": 146.2,
+      "value": 2645928,
+      "date": "2026-12-11",
       "port": 4927753786,
-      "why": "Disruptive Innovation thesis. Buy representing 0.05% of ARKK."
+      "why": "Disruptive Innovation thesis. Sell representing 0.05% of ARKK."
     },
     {
       "id": 2,
       "tid": 1,
-      "ticker": "CRSP",
-      "co": "CRISPR Therapeutics AG",
+      "ticker": "XE",
+      "co": "X-Energy Inc",
       "action": "BUY",
-      "shares": 29856,
-      "price": 44.62,
-      "value": 1332175,
-      "date": "2026-12-10",
+      "shares": 280180,
+      "price": 7.55,
+      "value": 2115359,
+      "date": "2026-12-11",
       "port": 4927753786,
-      "why": "Disruptive Innovation thesis. Buy representing 0.03% of ARKK."
+      "why": "Disruptive Innovation thesis. Buy representing 0.04% of ARKK."
     },
     {
       "id": 3,
       "tid": 1,
-      "ticker": "BEAM",
-      "co": "Beam Therapeutics Inc.",
-      "action": "BUY",
-      "shares": 37565,
-      "price": 27.45,
-      "value": 1031159,
-      "date": "2026-12-10",
-      "port": 4927753786,
-      "why": "Disruptive Innovation thesis. Buy representing 0.02% of ARKK."
-    },
-    {
-      "id": 4,
-      "tid": 1,
       "ticker": "KTOS",
       "co": "Kratos Defense & Security Solutions, Inc.",
       "action": "BUY",
-      "shares": 12561,
+      "shares": 16070,
       "price": 32.93,
-      "value": 413634,
-      "date": "2026-12-10",
+      "value": 529185,
+      "date": "2026-12-11",
       "port": 4927753786,
       "why": "Disruptive Innovation thesis. Buy representing 0.01% of ARKK."
+    },
+    {
+      "id": 7,
+      "tid": 3,
+      "ticker": "SDGR",
+      "co": "Schrodinger Inc",
+      "action": "SELL",
+      "shares": 32517,
+      "price": 23.0,
+      "value": 747891,
+      "date": "2026-12-11",
+      "port": 1599385569,
+      "why": "Genomics / Biotech thesis. Sell representing 0.05% of ARKG."
     },
     {
       "id": 8,
@@ -389,25 +388,25 @@
       "ticker": "ARCT",
       "co": "Arcturus Therapeutics Holdings Inc",
       "action": "BUY",
-      "shares": 228963,
-      "price": 8.3,
-      "value": 1900070,
-      "date": "2026-12-10",
+      "shares": 63318,
+      "price": 8.64,
+      "value": 546990,
+      "date": "2026-12-11",
       "port": 1599385569,
-      "why": "Genomics / Biotech thesis. Buy representing 0.12% of ARKG."
+      "why": "Genomics / Biotech thesis. Buy representing 0.03% of ARKG."
     },
     {
-      "id": 9,
-      "tid": 3,
-      "ticker": "SDGR",
-      "co": "Schrodinger Inc",
+      "id": 14,
+      "tid": 6,
+      "ticker": "LHX",
+      "co": "L3Harris Technologies, Inc.",
       "action": "SELL",
-      "shares": 75609,
-      "price": 23.0,
-      "value": 1739007,
-      "date": "2026-12-10",
-      "port": 1599385569,
-      "why": "Genomics / Biotech thesis. Sell representing 0.10% of ARKG."
+      "shares": 2535,
+      "price": 293.57,
+      "value": 744200,
+      "date": "2026-12-11",
+      "port": 515528325,
+      "why": "Space / Aerospace thesis. Sell representing 0.11% of ARKX."
     },
     {
       "id": 15,
@@ -415,28 +414,15 @@
       "ticker": "KTOS",
       "co": "Kratos Defense & Security Solutions, Inc.",
       "action": "BUY",
-      "shares": 13805,
+      "shares": 12984,
       "price": 75.91,
-      "value": 1047938,
-      "date": "2026-12-10",
+      "value": 985615,
+      "date": "2026-12-11",
       "port": 515528325,
       "why": "Space / Aerospace thesis. Buy representing 0.07% of ARKX."
     },
     {
-      "id": 16,
-      "tid": 6,
-      "ticker": "GRMN",
-      "co": "Garmin Ltd.",
-      "action": "SELL",
-      "shares": 1087,
-      "price": 230.97,
-      "value": 251062,
-      "date": "2026-12-10",
-      "port": 515528325,
-      "why": "Space / Aerospace thesis. Sell representing 0.05% of ARKX."
-    },
-    {
-      "id": 10,
+      "id": 9,
       "tid": 4,
       "ticker": "PLTR",
       "co": "Palantir Technologies Inc.",
@@ -449,7 +435,7 @@
       "why": "Fintech Innovation thesis. Sell representing 0.40% of ARKF."
     },
     {
-      "id": 11,
+      "id": 10,
       "tid": 4,
       "ticker": "NVDA",
       "co": "NVIDIA Corporation",
@@ -462,7 +448,7 @@
       "why": "Fintech Innovation thesis. Sell representing 0.30% of ARKF."
     },
     {
-      "id": 12,
+      "id": 11,
       "tid": 4,
       "ticker": "AMD",
       "co": "Advanced Micro Devices, Inc.",
@@ -475,7 +461,7 @@
       "why": "Fintech Innovation thesis. Sell representing 0.05% of ARKF."
     },
     {
-      "id": 24,
+      "id": 23,
       "tid": 14,
       "ticker": "JPM",
       "co": "JP Morgan Chase & Co. Common P 12/09/2026 12/10/2026 $1,001 - $15,000",
@@ -488,7 +474,7 @@
       "why": "Disclosed buy by David J. Taylor (House). STOCK Act filing 2026-12-10. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 25,
+      "id": 24,
       "tid": 14,
       "ticker": "T",
       "co": "AT&T Inc. (T) [ST] S 12/09/2026 12/10/2026 $1,001 - $15,000",
@@ -501,7 +487,7 @@
       "why": "Disclosed sell by David J. Taylor (House). STOCK Act filing 2026-12-10. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 5,
+      "id": 4,
       "tid": 2,
       "ticker": "TSLA",
       "co": "Tesla Inc",
@@ -514,7 +500,7 @@
       "why": "Next-Gen Internet / Fintech thesis. Buy representing 0.20% of ARKW."
     },
     {
-      "id": 6,
+      "id": 5,
       "tid": 2,
       "ticker": "RBRK",
       "co": "Rubrik, Inc.",
@@ -527,7 +513,7 @@
       "why": "Next-Gen Internet / Fintech thesis. Sell representing 0.20% of ARKW."
     },
     {
-      "id": 7,
+      "id": 6,
       "tid": 2,
       "ticker": "ETHQ.U",
       "co": "3iQ Ether Staking ETF",
@@ -540,7 +526,7 @@
       "why": "Next-Gen Internet / Fintech thesis. Sell representing 0.03% of ARKW."
     },
     {
-      "id": 13,
+      "id": 12,
       "tid": 5,
       "ticker": "NVDA",
       "co": "NVIDIA Corporation",
@@ -553,7 +539,7 @@
       "why": "Robotics / Autonomous Tech thesis. Sell representing 0.25% of ARKQ."
     },
     {
-      "id": 14,
+      "id": 13,
       "tid": 5,
       "ticker": "AMD",
       "co": "Advanced Micro Devices, Inc.",
@@ -566,7 +552,7 @@
       "why": "Robotics / Autonomous Tech thesis. Buy representing 0.25% of ARKQ."
     },
     {
-      "id": 26,
+      "id": 25,
       "tid": 15,
       "ticker": "META",
       "co": "Meta Platforms, Inc. - Class A P 11/30/2026 12/01/2026 $1,001 - $15,000",
@@ -579,7 +565,7 @@
       "why": "Disclosed buy by Maria Elvira Salazar (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 27,
+      "id": 26,
       "tid": 15,
       "ticker": "NVDA",
       "co": "NVIDIA Corporation P 11/30/2026 12/01/2026 $1,001 - $15,000",
@@ -592,7 +578,7 @@
       "why": "Disclosed buy by Maria Elvira Salazar (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 28,
+      "id": 27,
       "tid": 15,
       "ticker": "GLW",
       "co": "Corning Incorporated (GLW) [ST]",
@@ -605,7 +591,7 @@
       "why": "Disclosed sell by Maria Elvira Salazar (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 29,
+      "id": 28,
       "tid": 15,
       "ticker": "BEP",
       "co": "Brookfield Renewable Partners L.P. P 11/30/2026 12/01/2026 $1,001 - $15,000",
@@ -618,7 +604,7 @@
       "why": "Disclosed buy by Maria Elvira Salazar (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 30,
+      "id": 29,
       "tid": 16,
       "ticker": "UNP",
       "co": "Union Pacific Corporation (UNP) [ST]",
@@ -631,7 +617,7 @@
       "why": "Disclosed sell by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 31,
+      "id": 30,
       "tid": 16,
       "ticker": "CSCO",
       "co": "SP Cisco Systems, Inc. S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000",
@@ -644,7 +630,7 @@
       "why": "Disclosed sell by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 32,
+      "id": 31,
       "tid": 16,
       "ticker": "LYB",
       "co": "SP LyondellBasell Industries NV S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000",
@@ -657,7 +643,7 @@
       "why": "Disclosed sell by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 33,
+      "id": 32,
       "tid": 16,
       "ticker": "TGT",
       "co": "SP Target Corporation S (partial) 11/24/2026 11/24/2026 $1,001 - $15,000",
@@ -670,7 +656,7 @@
       "why": "Disclosed sell by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 34,
+      "id": 33,
       "tid": 14,
       "ticker": "PG",
       "co": "Procter & Gamble Company (PG) [ST] S 11/24/2026 11/25/2026 $1,001 - $15,000",
@@ -683,7 +669,7 @@
       "why": "Disclosed sell by David J. Taylor (House). STOCK Act filing 2026-11-29. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 35,
+      "id": 34,
       "tid": 14,
       "ticker": "HD",
       "co": "Home Depot, Inc. (HD) [ST] S 11/24/2026 11/25/2026 $1,001 - $15,000",
@@ -696,7 +682,7 @@
       "why": "Disclosed sell by David J. Taylor (House). STOCK Act filing 2026-11-29. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 36,
+      "id": 35,
       "tid": 14,
       "ticker": "LRCX",
       "co": "Lam Research Corporation (LRCX) [ST]",
@@ -709,7 +695,7 @@
       "why": "Disclosed buy by David J. Taylor (House). STOCK Act filing 2026-11-29. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 37,
+      "id": 36,
       "tid": 17,
       "ticker": "KO",
       "co": "Coca-Cola Company (KO) [ST] S 11/23/2026 11/30/2026 $15,001 -",
@@ -722,7 +708,7 @@
       "why": "Disclosed sell by Debbie Dingell (House). STOCK Act filing 2026-12-02. Reported range: $15,001 - $50,000."
     },
     {
-      "id": 38,
+      "id": 37,
       "tid": 18,
       "ticker": "AMZN",
       "co": "SP Amazon.com, Inc. P 11/20/2026 12/04/2026 $1,001 - $15,000",
@@ -735,7 +721,7 @@
       "why": "Disclosed buy by John J Mr McGuire (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 39,
+      "id": 38,
       "tid": 18,
       "ticker": "MSFT",
       "co": "Microsoft Corporation (MSFT) [ST]",
@@ -748,7 +734,7 @@
       "why": "Disclosed buy by John J Mr McGuire (House). STOCK Act filing 2026-12-08. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 40,
+      "id": 39,
       "tid": 19,
       "ticker": "STT",
       "co": "SP State Street Corporation Common S (partial) 11/17/2026 11/17/2026 $50,001 -",
@@ -761,7 +747,7 @@
       "why": "Disclosed sell by Jake Auchincloss (House). STOCK Act filing 2026-12-10. Reported range: $50,001 - $100,000."
     },
     {
-      "id": 41,
+      "id": 40,
       "tid": 16,
       "ticker": "LLY",
       "co": "Eli Lilly and Company (LLY) [ST]",
@@ -774,7 +760,7 @@
       "why": "Disclosed buy by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 42,
+      "id": 41,
       "tid": 16,
       "ticker": "MRVL",
       "co": "Marvell Technology, Inc. (MRVL) [ST]",
@@ -787,7 +773,7 @@
       "why": "Disclosed sell by Harriet Hageman (House). STOCK Act filing 2026-12-03. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 43,
+      "id": 42,
       "tid": 20,
       "ticker": "ROK",
       "co": "Rockwell Automation, Inc. (ROK) [ST]",
@@ -800,7 +786,7 @@
       "why": "Disclosed sell by Kevin Hern (House). STOCK Act filing 2026-11-24. Reported range: $50,001 - $100,000."
     },
     {
-      "id": 44,
+      "id": 43,
       "tid": 21,
       "ticker": "TBLA",
       "co": "Taboola.com Ltd. - Ordinary Shares S 11/16/2026 12/02/2026 $1,001 - $15,000",
@@ -813,7 +799,7 @@
       "why": "Disclosed sell by Daniel Goldman (House). STOCK Act filing 2026-12-07. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 45,
+      "id": 44,
       "tid": 22,
       "ticker": "PG",
       "co": "Procter & Gamble Company (PG) [ST] P 11/16/2026 12/04/2026 $1,001 - $15,000",
@@ -826,7 +812,7 @@
       "why": "Disclosed buy by Lloyd Doggett (House). STOCK Act filing 2026-12-04. Reported range: $1,001 - $15,000."
     },
     {
-      "id": 46,
+      "id": 45,
       "tid": 20,
       "ticker": "CMI",
       "co": "JT Cummins Inc. (CMI) S (partial) 11/16/2026 11/19/2026 $15,001 -",
@@ -839,7 +825,7 @@
       "why": "Disclosed sell by Kevin Hern (House). STOCK Act filing 2026-11-24. Reported range: $15,001 - $50,000."
     },
     {
-      "id": 47,
+      "id": 46,
       "tid": 20,
       "ticker": "ROK",
       "co": "Rockwell Automation, Inc. (ROK) [ST]",
@@ -852,7 +838,7 @@
       "why": "Disclosed sell by Kevin Hern (House). STOCK Act filing 2026-11-24. Reported range: $100,001 - $250,000."
     },
     {
-      "id": 48,
+      "id": 47,
       "tid": 18,
       "ticker": "AVGO",
       "co": "Broadcom Inc. (AVGO) [ST]",
